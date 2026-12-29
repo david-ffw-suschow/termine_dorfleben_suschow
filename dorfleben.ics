@@ -123,6 +123,12 @@ SUMMARY:Weihnachtsfeier Heimatverein
 DESCRIPTION:Beginn unter Vorbehalt. Genaue Zeit wird vom Verein informiert
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270219T170000
+DTEND:20270219T210000
+SUMMARY:Weihnachtsbaumbrennen (-werfen)
+DESCRIPTION:Gemeinsames Weihnachtsbaumbrennen der Suschower Vereine, der Freiwilligen Feuerwehr und der Domowina.
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270224T190000
 DTEND:20270224T200000
 SUMMARY:Sitzung Ortsbeirat Suschow
